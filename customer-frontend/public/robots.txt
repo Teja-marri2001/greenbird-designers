@@ -1,0 +1,18 @@
+# GreenBird Designers — Production Robots Directive
+User-agent: *
+Allow: /
+Allow: /collections
+Allow: /collections/
+Allow: /design/
+Allow: /custom-design
+Allow: /about
+Allow: /contact
+
+# Disallow admin portal paths & internal API endpoints from public web crawlers
+Disallow: /api/
+Disallow: /admin
+Disallow: /login
+
+# Canonical Sitemap Location
+Sitemap: https://greenbirddesigners.com/sitemap.xml
+

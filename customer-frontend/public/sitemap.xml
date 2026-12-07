@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Core Atelier Landing & Portfolio Hubs -->
+  <url>
+    <loc>https://greenbirddesigners.com/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/collections</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/collections/womens</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/collections/mens</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/custom-design</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/about</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/contact</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Real Published Garment Products -->
+  <url>
+    <loc>https://greenbirddesigners.com/design/emerald-raw-silk-heritage-lehenga</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Emerald Raw Silk Heritage Lehenga</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/ivory-gold-royal-jodhpuri-bandhgala</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Ivory and Gold Royal Jodhpuri Bandhgala</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/midnight-velvet-zari-draped-cocktail-saree</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Midnight Velvet and Zari Draped Cocktail Saree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/rose-gold-banarasi-silk-floor-length-anarkali</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Rose Gold Banarasi Silk Floor Length Anarkali</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/asymmetrical-raw-silk-kurta-bundi-set</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Asymmetrical Raw Silk Kurta and Bundi Set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/custom-concept-hand-embroidered-cape-sharara-set</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Custom Concept Hand Embroidered Cape and Sharara Set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/royal-raw-silk-embroidered-sherwani</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Royal Raw Silk Embroidered Sherwani</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/handcrafted-tussar-silk-nehru-jacket-kurta</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Handcrafted Tussar Silk Nehru Jacket and Kurta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/classic-tailored-linen-kurta-churidar</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Classic Tailored Linen Kurta and Churidar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/bespoke-italian-wool-tuxedo-bandhgala-suit</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Bespoke Italian Wool Tuxedo Bandhgala Suit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/royal-chanderi-silk-kurti-palazzo-ensemble</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Royal Chanderi Silk Kurti and Palazzo Ensemble</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://greenbirddesigners.com/design/peach-blossom-organza-floral-drape-saree</loc>
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Peach Blossom Organza Floral Drape Saree</image:title>
+    </image:image>
+  </url>
+</urlset>
+
