@@ -28,3 +28,7 @@ Thumbs.db
 backend/uploads/*
 !backend/uploads/.gitkeep
 !backend/uploads/*/.gitkeep
+
+# Database backups - never commit
+*.sql
+*.sql.gz

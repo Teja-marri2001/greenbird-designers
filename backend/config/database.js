@@ -14,7 +14,7 @@ const sequelize = new Sequelize(dbName, dbUser, dbPassword, {
   dialect: 'mysql',
   logging: process.env.NODE_ENV === 'development' ? console.log : false,
   pool: {
-    max: 10,
+    max: 4,
     min: 0,
     acquire: 30000,
     idle: 10000,
