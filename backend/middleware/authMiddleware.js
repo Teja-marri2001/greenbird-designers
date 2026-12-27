@@ -12,7 +12,9 @@ const ALLOWED_ORIGINS = [
   'http://127.0.0.1:5173',
   'http://127.0.0.1:5174',
   'https://admin.greenbirddesigners.com',
-  'https://greenbirddesigners.com'
+  'https://greenbirddesigners.com',
+  'https://greenbird-admin.onrender.com',
+  'https://greenbird-customer.onrender.com'
 ];
 
 /**
